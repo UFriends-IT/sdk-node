@@ -1,0 +1,63 @@
+{
+  "name": "@ufriends/sdk",
+  "version": "1.0.0",
+  "description": "Official Node.js & TypeScript SDK for Ufriends Developer API v1 (Nigerian VTU, Cheap Data, Airtime, Bills, NIN/BVN Identity Verification & AI Agent Tools)",
+  "keywords": [
+    "ufriends",
+    "nigeria",
+    "vtu",
+    "data-api",
+    "airtime",
+    "nin-verification",
+    "bvn-verification",
+    "bills-payment",
+    "ai-tools",
+    "sdk"
+  ],
+  "homepage": "https://www.ufriends.com.ng/docs",
+  "bugs": {
+    "url": "https://github.com/UFriends-IT/sdk-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UFriends-IT/sdk-node.git"
+  },
+  "license": "MIT",
+  "author": "Ufriends IT <support@ufriends.com.ng>",
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./ai-tools": {
+      "types": "./dist/ai-tools/index.d.ts",
+      "import": "./dist/ai-tools/index.js",
+      "require": "./dist/ai-tools/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0"
+  }
+}

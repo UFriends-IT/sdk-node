@@ -1,6 +1,6 @@
 {
   "name": "@ufriends/sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Node.js & TypeScript SDK for Ufriends Developer API v1 (Nigerian VTU, Cheap Data, Airtime, Bills, NIN/BVN Identity Verification & AI Agent Tools)",
   "keywords": [
     "ufriends",
